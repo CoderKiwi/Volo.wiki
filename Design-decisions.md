@@ -4,9 +4,6 @@ Vue is a popular and easy-to-learn JavaScript framework. The hope is that more d
 # Typescript
 TypeScript offers the flexibility of JavaScript but includes stronger typing. It's widely known, and easily learned, and is likely the closest thing to C# and ASP.NET for developers from other Plex-related projects
 
-# CSS
-The app should be designed in a way so that the user can configure the color scheme. 
-
 # axios
 Decided during [issue #3](https://github.com/CoderKiwi/Volo/issues/3#issue-493717119).
 
